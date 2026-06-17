@@ -1,0 +1,209 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+%\usepackage{marvosym}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Hardik Agarwal} \\ \vspace{2pt}
+    \small +91 6375620580 $|$ \href{mailto:hardikagarwal0508@gmail.com}{\underline{hardikagarwal0508@gmail.com}} $|$ \href{mailto:cs24b1016@iiitr.ac.in}{\underline{cs24b1016@iiitr.ac.in}} \\ \vspace{2pt}
+    \href{https://www.linkedin.com/in/hardik-agarwal-825785326/}{\underline{linkedin.com/in/hardik-agarwal-825785326}} $|$
+    \href{https://github.com/HARDIKAGARWAL0508}{\underline{github.com/HARDIKAGARWAL0508}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Information Technology Raichur}{Raichur, Karnataka}
+      {B.Tech in Computer Science and Engineering; \textbf{CGPA: 7.47}}{Aug. 2024 -- May 2028}
+      \resumeItemListStart
+        \vspace{2pt}\resumeItem{\textbf{Relevant Coursework:} Design and Analysis of Algorithms, Computer Architecture and Organization, Probability, Database Management Systems, Operating Systems, Compiler Design}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Delhi Public World School,}{Kotputli, Rajasthan}
+      {Class XII (12th); \textbf{Percentage: 82.4\%}}{2023}
+    \resumeSubheading
+      {Emmanuel Mission Secondary School,}{Kotputli, Rajasthan}
+      {Class X (10th); \textbf{Percentage: 96\%}}{2021}
+  \resumeSubHeadingListEnd
+
+
+%-----------INTERNSHIP EXPERIENCE-----------
+\section{Internship Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Virtual Internship -- RealtyAI: Smart Real Estate Insight Platform}{Sep. 2025 -- Nov. 2025}
+      {Infosys Springboard (Internship 6.0, Batch B3) $|$ \textit{Certificate issued: Jan. 13, 2026}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built an end-to-end real estate intelligence platform integrating three ML models -- \textbf{CNN} for satellite image classification, \textbf{XGBoost} for price prediction, and \textbf{LSTM} for time-series forecasting}
+        \resumeItem{Developed a full-stack \textbf{Streamlit} web app with secure \textbf{SQLite} authentication, deployed on Streamlit Cloud; awarded Certificate of Completion by Infosys Springboard (Jan. 2026)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------LEADERSHIP & ACTIVITIES-----------
+\section{Leadership \& Activities}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Core Member, Aurora Club}{Jan. 2025 -- Present}
+      {Indian Institute of Information Technology Raichur}{Raichur, Karnataka}
+      \resumeItemListStart
+        \resumeItem{Organizing counselling sessions for students, fun activities, and engaging social events to foster a sense of community}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Core Member, Cybersecurity Club}{Aug. 2025 -- Present}
+      {Indian Institute of Information Technology Raichur}{Raichur, Karnataka}
+      \resumeItemListStart
+        \resumeItem{Actively participate in club activities and contribute to the planning of cybersecurity-focused events and workshops}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects \& Research}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{RoadEye AI} $|$ \emph{Flutter, Python, Firebase, ML} $|$ \href{https://github.com/HARDIKAGARWAL0508/RoadEye-AI-1}{\underline{GitHub}}}{Sep. 2025 -- Nov. 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a cross-platform mobile app using \textbf{Flutter} integrated with \textbf{Firebase} (Auth, Firestore, Storage) for real-time vehicle detection and road incident reporting}
+            \resumeItem{Integrated ML models for on-device inference and connected the app to a \textbf{Python} backend; managed Android/iOS build pipelines and Firebase configuration across platforms}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+    {\textbf{RealtyAI -- Smart Real Estate Insight Platform}}{Sep. 2025 -- Nov. 2025}
+
+\vspace{-5pt}
+
+\resumeItem{\emph{Tech Stack: Python, Streamlit, TensorFlow, XGBoost, SQLite} $|$ 
+\href{https://github.com/HARDIKAGARWAL0508/Reality_Ai}{\underline{GitHub}}}
+          \resumeItemListStart
+            \resumeItem{Built an AI-powered web platform combining \textbf{CNN} (satellite image classification), \textbf{XGBoost} (price prediction), and \textbf{LSTM} (time-series forecasting) into a single \textbf{Streamlit} interface with \textbf{SQLite} authentication}
+            \resumeItem{Implemented full ML pipeline -- preprocessing, training, evaluation -- using TensorFlow, Keras, Scikit-learn, Pandas, NumPy, and OpenCV; deployed on \textbf{Streamlit Cloud}}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C/C++, Python, Javascript, Java, Dart, SQL, Bash} \\
+     \textbf{Frameworks}{: Streamlit, React.js, Node.js, TensorFlow, Keras, Scikit-learn, XGBoost} \\
+     \textbf{Developer Tools}{: Git, Docker, Linux, LaTeX, ngrok} \\
+     \textbf{Databases}{: MySQL, PostgreSQL, SQLite}\\
+     \textbf{Soft skills}{: Directed teams, Presented ideas, Optimized workflows, Ensured accountability, Collaborated effectively}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
